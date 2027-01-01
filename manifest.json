@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "version": "1.0.0",
+  "api_version": "v1",
+  "generated_at": "2027-01-01T03:18:50.510730Z",
+  "files": [
+    {
+      "name": "pflanzenschutz.sqlite.br",
+      "url": "https://abbas-hoseiny.github.io/pflanzenschutz-db/pflanzenschutz.sqlite.br",
+      "size": 6900270,
+      "sha256": "a5e8845c6fab1092109de6ef614382afa4b527e6fcd5fcbc7ae3acf159c82d42",
+      "encoding": "brotli",
+      "type": "sqlite"
+    },
+    {
+      "name": "pflanzenschutz.sqlite.zip",
+      "url": "https://abbas-hoseiny.github.io/pflanzenschutz-db/pflanzenschutz.sqlite.zip",
+      "size": 12715660,
+      "sha256": "720d525ce5b7fd46e5319b0783f12017648307097d556633490afc4b6f1975a1",
+      "encoding": "zip",
+      "type": "sqlite"
+    }
+  ],
+  "tables": {
+    "bvl_stand": 1,
+    "bvl_mittel": 2201,
+    "bvl_awg": 31205,
+    "bvl_awg_kultur": 42975,
+    "bvl_awg_schadorg": 47623,
+    "bvl_awg_aufwand": 39945,
+    "bvl_awg_wartezeit": 16627,
+    "bvl_wirkstoff": 482,
+    "bvl_mittel_wirkstoff": 0,
+    "bvl_mittel_vertrieb": 1797,
+    "bvl_mittel_enrichments": 59
+  },
+  "build": {
+    "start_time": "2027-01-01T03:11:55.232144Z",
+    "end_time": "2027-01-01T03:18:50.510686Z",
+    "duration_seconds": 415.278542,
+    "python_version": "3.11.18",
+    "runner": "github-actions"
+  }
+}
